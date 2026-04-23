@@ -2,7 +2,7 @@ import { test, expect } from "@playwright/test";
 import { LoginPage } from "../pages/LoginPage";
 
 //Fixtures
-import { validUser } from "../utils/users";
+import { validUser } from "../data/users";
 
 test.beforeEach(async ({ page }) => {
   const loginPage = new LoginPage(page);
